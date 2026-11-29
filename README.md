@@ -18,10 +18,11 @@ PhD student in Measurement, Evaluation, and Statistics at Teachers College, Colu
 
 - [Recovering cluster structure under missing data](https://github.com/lindseyliu17/cluster-recovery-missing-data): a simulation study in R of how proximity measures and missing-data handling affect cluster recovery
 - [Multivariate differences in entrepreneurial profiles](https://github.com/lindseyliu17/entrepreneurial-profiles-manova): MANOVA and descriptive LDA in R using an open survey dataset
+- [ESL NLP analysis](https://github.com/lindseyliu17/ESL_NLP_analysis): lexical profiling, rule-based grammar error detection, and automated essay scoring of English learner writing in Python
 
 **Selected work**
 
 - Keller, B., Liu, L., & Huan, Y. (in press). *Estimating effects of time-varying special education regimes using targeted maximum likelihood estimation.* [Preprint](https://osf.io/preprints/psyarxiv/fs7tw_v2)
 - Chan, W., Liu, L., et al. (2026). *Assessing changes in teacher reflections using sentence-level sentiment analysis: Challenges and implications.* [Article](https://doi.org/10.1080/00220973.2026.2707110)
 
-Repositories here use simulated or publicly available data only.
+Repositories share no confidential or licensed data; licensed datasets are described with instructions for obtaining them.
