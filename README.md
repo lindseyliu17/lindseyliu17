@@ -22,7 +22,8 @@ PhD student in Measurement, Evaluation, and Statistics at Teachers College, Colu
 
 **Selected work**
 
-- Keller, B., Liu, L., & Huan, Y. (in press). *Estimating effects of time-varying special education regimes using targeted maximum likelihood estimation.* [Preprint](https://osf.io/preprints/psyarxiv/fs7tw_v2)
 - Chan, W., Liu, L., et al. (2026). *Assessing changes in teacher reflections using sentence-level sentiment analysis: Challenges and implications.* [Article](https://doi.org/10.1080/00220973.2026.2707110)
+- Keller, B., Liu, L., & Huan, Y. (2026). *Estimating effects of time-varying special education regimes using targeted maximum likelihood.* [Article](https://doi.org/10.1027/2151-2604/a000645)
+- Moya-Galé, G., Goudarzi, A., Maas, E., Chen, X., Liu, L., & Keller, B. (in press). *Noise-augmented automatic speech recognition to improve intelligibility, ease of understanding and naturalness in Parkinson’s disease: A phase 1a study.*
 
 Repositories share no confidential or licensed data; licensed datasets are described with instructions for obtaining them.
